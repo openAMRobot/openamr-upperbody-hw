@@ -2,6 +2,11 @@
 
 Upper-body hardware for OpenAMRobot 2.0: the lift column on a two-position base plate, the arm profile and arm mounts, equipment brackets and cable routing on the mobile platform.
 
+> [!TIP]
+> **Join the team.** This repository is part of the OpenAMRobot track **Electronics and mechanical design**. The upper body: arm mounts on the lift, head camera, wiring and the BOM for the dual-arm build. Most tasks start in simulation, no hardware needed. Take a [good first issue](https://github.com/search?q=org%3AopenAMRobot+label%3A%22good+first+issue%22+state%3Aopen&type=issues), open a draft pull request, and grow from one issue to owning a module. A maintainer answers within two working days, and contributors are credited on the [Team page](https://botshare.ai/team).
+>
+> **[See all ten tracks →](https://botshare.ai/contribute)** · **[Contributing guide →](CONTRIBUTING.md)**
+
 > **Status:** Design and integration scope. This repository does not yet provide a released upper-body design or fabrication/commissioning evidence.
 
 ## Current deliverables
